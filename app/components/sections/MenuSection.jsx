@@ -5,33 +5,33 @@
 import Image from 'next/image';
 import { motion } from 'framer-motion';
 import { ScrollReveal, StaggerReveal } from '../animations/ScrollReveal';
-import { Leaf, Flame, Fish } from 'lucide-react';
+import { Flame, Fish, Star, Pizza, Soup } from 'lucide-react';
 
 const menuItems = [
     {
-        name: "Truffle Risotto",
-        description: "Arborio rice, black truffle, aged parmesan, micro herbs",
-        price: "€48",
-        image: "https://images.unsplash.com/photo-1565958011703-44f9829ba187?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
-        icon: Leaf,
-        category: "Signature",
+        name: "Nepali Style Pizza",
+        description: "Crispy stone-baked pizza, local cheese, roasted vegetables, aromatic Nepali spices",
+        price: "Rs. 500+",
+        image: "/images/pizza.avif",
+        icon: Pizza,
+        category: "Pizza",
     },
     {
-        name: "Wagyu A5 Tenderloin",
-        description: "Japanese wagyu, bone marrow jus, seasonal vegetables",
-        price: "€125",
-        image: "https://images.unsplash.com/photo-1563379926898-05f4575a45d8?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+        name: "Himalayan Chicken Sekuwa",
+        description: "Char-grilled chicken marinated in Nepali spices, herbs, garlic and mustard",
+        price: "Rs. 1100/kg",
+        image: "https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?auto=format&fit=crop&w=800&q=80",
         icon: Flame,
         category: "From the Grill",
     },
     {
-        name: "Mediterranean Sea Bass",
-        description: "Line-caught bass, saffron beurre blanc, fennel",
-        price: "€68",
-        image: "https://images.unsplash.com/photo-1504674900247-0877df9cc836?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
-        icon: Fish,
-        category: "Ocean",
-    },
+        name: "Momo Platter",
+        description: "Hand-folded Nepali dumplings filled with spiced chicken, served with traditional achar",
+        price: "Rs. 120+",
+        image: "https://images.unsplash.com/photo-1625220194771-7ebdea0b70b9?auto=format&fit=crop&w=800&q=80",
+        icon: Soup,
+        category: "Nepali Special",
+    }
 ];
 
 export function MenuSection() {
@@ -42,7 +42,7 @@ export function MenuSection() {
                 <div className="text-center mb-20">
                     <ScrollReveal>
                         <p className="text-[#D4AF37] tracking-[0.3em] uppercase text-sm mb-4">
-                            Curated Selection
+                            Flavors of Nepal 🌿
                         </p>
                     </ScrollReveal>
 
@@ -54,8 +54,9 @@ export function MenuSection() {
 
                     <ScrollReveal delay={0.2}>
                         <p className="text-[#CCCCCC] text-lg max-w-2xl mx-auto">
-                            Each dish is crafted with precision and passion, using only the finest
-                            seasonal ingredients sourced from around the world.
+                            Every dish is prepared with passion, using fresh ingredients, authentic Nepali spices, and
+                            traditional flavors inspired by the heart of the Himalayas.
+
                         </p>
                     </ScrollReveal>
                 </div>
@@ -102,18 +103,9 @@ export function MenuSection() {
                                     {item.description}
                                 </p>
 
-                                {/* Hover underline effect */}
                                 <div className="mt-6 pt-4 border-t border-white/5">
                                     <span className="inline-flex items-center text-[#CCCCCC] text-sm tracking-wide group-hover:text-[#D4AF37] transition-colors duration-300">
-                                        View Details
-                                        <svg
-                                            className="w-4 h-4 ml-2 transform group-hover:translate-x-2 transition-transform duration-300"
-                                            fill="none"
-                                            stroke="currentColor"
-                                            viewBox="0 0 24 24"
-                                        >
-                                            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M17 8l4 4m0 0l-4 4m4-4H3" />
-                                        </svg>
+                                        <Star className="w-3.5 h-3.5 text-[#D4AF37]" />
                                     </span>
                                 </div>
                             </div>
