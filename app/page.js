@@ -5,10 +5,12 @@ import { MenuSection } from "./components/sections/MenuSection";
 import { ChefsSection } from "./components/sections/ChefsSection";
 import { ReservationsSection } from "./components/sections/ReservationsSection";
 import { FooterSection } from "./components/sections/FooterSection";
+import Navbar from "./components/Navbar/Navbar";
 
 export default function Home() {
   return (
     <main className="relative">
+      <Navbar />
       <HeroSection />
 
       <ExperienceSection />

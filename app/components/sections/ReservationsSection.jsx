@@ -200,7 +200,7 @@ export function ReservationsSection() {
                     <div>
                       <p className="text-white mb-1">Hours</p>
                       <p className="text-[#999999] text-sm">
-                        Time: 8:00 AM – 9:00 PM<br />
+                        Time: 9:00 AM – 9:00 PM<br />
                         All Day Open
                       </p>
                     </div>
@@ -211,13 +211,8 @@ export function ReservationsSection() {
                   <p className="text-[#999999] text-sm mb-4">Follow Us</p>
                   <div className="flex gap-4">
                     <a
-                      href="#"
-                      className="w-10 h-10 border border-white/10 flex items-center justify-center text-[#CCCCCC] hover:border-[#D4AF37] hover:text-[#D4AF37] transition-colors duration-300"
-                    >
-                      <FaInstagram className="w-4 h-4" />
-                    </a>
-                    <a
-                      href="#"
+                      href="https://web.facebook.com/red.chillies.393"
+                      target="_blank"
                       className="w-10 h-10 border border-white/10 flex items-center justify-center text-[#CCCCCC] hover:border-[#D4AF37] hover:text-[#D4AF37] transition-colors duration-300"
                     >
                       <FaFacebook className="w-4 h-4" />

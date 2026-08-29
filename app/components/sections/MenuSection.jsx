@@ -20,7 +20,7 @@ const menuItems = [
         name: "Himalayan Chicken Sekuwa",
         description: "Char-grilled chicken marinated in Nepali spices, herbs, garlic and mustard",
         price: "Rs. 1100/kg",
-        image: "https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?auto=format&fit=crop&w=800&q=80",
+        image: "/images/sekuwa.avif",
         icon: Flame,
         category: "From the Grill",
     },
@@ -28,7 +28,7 @@ const menuItems = [
         name: "Momo Platter",
         description: "Hand-folded Nepali dumplings filled with spiced chicken, served with traditional achar",
         price: "Rs. 120+",
-        image: "https://images.unsplash.com/photo-1625220194771-7ebdea0b70b9?auto=format&fit=crop&w=800&q=80",
+        image: "/images/momo.avif",
         icon: Soup,
         category: "Nepali Special",
     }
@@ -122,7 +122,7 @@ export function MenuSection() {
                         href="#full-menu"
                         className="inline-block px-12 py-4 border border-[#D4AF37] text-[#D4AF37] font-medium tracking-widest text-sm uppercase hover:bg-[#D4AF37] hover:text-[#0A0A0A] transition-all duration-300"
                     >
-                        View Full Menu
+                        All Time Favorite
                     </a>
                 </ScrollReveal>
             </div>
