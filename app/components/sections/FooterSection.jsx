@@ -78,6 +78,17 @@ export function FooterSection() {
                                 </li>
                             </ul>
 
+                            {/* Direct Owner Contact for Issues */}
+                            <div className="mt-4 pt-3 border-t border-white/10">
+                                <p className="text-xs text-[#999999] mb-1">Having an issue reaching us?</p>
+                                <a
+                                    href="tel:+9779851121107"
+                                    className="text-xs text-[#D4AF37] hover:underline flex items-center gap-1 font-medium"
+                                >
+                                    Contact Owner Directly: +977 9851121107
+                                </a>
+                            </div>
+
                             {/* Social */}
                             <div className="flex gap-3 mt-6">
                                 <a
@@ -85,6 +96,7 @@ export function FooterSection() {
                                     className="w-10 h-10 border border-white/10 flex items-center justify-center text-[#CCCCCC] hover:border-[#D4AF37] hover:text-[#D4AF37] transition-colors duration-300"
                                     aria-label="Facebook"
                                     target='_blank'
+                                    rel="noopener noreferrer"
                                 >
                                     <FaFacebook className="w-4 h-4" />
                                 </a>

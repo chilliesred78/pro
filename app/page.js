@@ -6,6 +6,7 @@ import { ChefsSection } from "./components/sections/ChefsSection";
 import { ReservationsSection } from "./components/sections/ReservationsSection";
 import { FooterSection } from "./components/sections/FooterSection";
 import Navbar from "./components/Navbar/Navbar";
+import RestaurantLocation from "./components/sections/RestaurantLocation";
 
 export default function Home() {
   return (
@@ -23,6 +24,7 @@ export default function Home() {
 
       {/* Reservations */}
       <ReservationsSection />
+      <RestaurantLocation />
 
       {/* Footer */}
       <FooterSection />

@@ -83,7 +83,7 @@ export function ChefsSection() {
                                     src={chef.image}
                                     alt={chef.name}
                                     fill
-                                    className="object-cover grayscale group-hover:grayscale-0 transition-all duration-700 group-hover:scale-105"
+                                    className="object-cover transition-all duration-700 group-hover:scale-105"
                                     sizes="(max-width: 768px) 100vw, 33vw"
                                 />
 
