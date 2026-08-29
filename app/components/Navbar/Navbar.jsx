@@ -21,9 +21,9 @@ const Navbar = () => {
             <a href="#" className="navbar-logo">
                 <Image
                     className={isOpen ? "open" : ""}
-                    src="/images/LogoSite.png"
+                    src="/images/logoSite.png"
                     alt="Restaurant Logo"
-                    width={80}
+                    width={80} 
                     height={60} 
                     priority
                 />

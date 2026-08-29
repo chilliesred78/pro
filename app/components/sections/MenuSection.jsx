@@ -27,7 +27,7 @@ const menuItems = [
     {
         name: "Momo Platter",
         description: "Hand-folded Nepali dumplings filled with spiced chicken, served with traditional achar",
-        price: "Rs. 120+",
+        price: "Rs. 140+",
         image: "/images/momo.avif",
         icon: Soup,
         category: "Nepali Special",
