@@ -20,7 +20,7 @@ const menuItems = [
         name: "Himalayan Chicken Sekuwa",
         description: "Char-grilled chicken marinated in Nepali spices, herbs, garlic and mustard",
         price: "Rs. 1100/kg",
-        image: "/images/sekuwa.avif",
+        image: "/images/sekuwa.png",
         icon: Flame,
         category: "From the Grill",
     },
