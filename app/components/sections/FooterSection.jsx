@@ -2,7 +2,7 @@
 "use client";
 
 import { UtensilsCrossed, MapPin, Phone } from 'lucide-react';
-import { FaInstagram, FaFacebook } from 'react-icons/fa';
+import { FaInstagram, FaTiktok, FaFacebook } from 'react-icons/fa';
 import { ScrollReveal } from '../animations/ScrollReveal';
 import Link from 'next/link';
 
@@ -99,6 +99,15 @@ export function FooterSection() {
                                     rel="noopener noreferrer"
                                 >
                                     <FaFacebook className="w-4 h-4" />
+                                </a>
+                                <a
+                                    href="https://www.tiktok.com/@redchillies02kawasoti"
+                                    className="w-10 h-10 border border-white/10 flex items-center justify-center text-[#CCCCCC] hover:border-[#D4AF37] hover:text-[#D4AF37] transition-colors duration-300"
+                                    aria-label="Facebook"
+                                    target='_blank'
+                                    rel="noopener noreferrer"
+                                >
+                                    <FaTiktok className="w-4 h-4" />
                                 </a>
                             </div>
                         </ScrollReveal>

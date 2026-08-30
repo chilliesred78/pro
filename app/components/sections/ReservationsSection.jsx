@@ -5,7 +5,7 @@ import { useActionState } from "react";
 import Image from "next/image";
 import { ScrollReveal } from "../animations/ScrollReveal";
 import { MapPin, Phone, Mail, Clock, Wine } from "lucide-react";
-import { FaInstagram, FaFacebook } from "react-icons/fa";
+import { FaInstagram, FaFacebook, FaTiktok } from "react-icons/fa";
 import { createReservation } from "@/actions/reservation";
 
 export function ReservationsSection() {
@@ -216,6 +216,15 @@ export function ReservationsSection() {
                       className="w-10 h-10 border border-white/10 flex items-center justify-center text-[#CCCCCC] hover:border-[#D4AF37] hover:text-[#D4AF37] transition-colors duration-300"
                     >
                       <FaFacebook className="w-4 h-4" />
+                    </a>
+                    <a
+                      href="https://www.tiktok.com/@redchillies02kawasoti"
+                      className="w-10 h-10 border border-white/10 flex items-center justify-center text-[#CCCCCC] hover:border-[#D4AF37] hover:text-[#D4AF37] transition-colors duration-300"
+                      aria-label="Facebook"
+                      target='_blank'
+                      rel="noopener noreferrer"
+                    >
+                      <FaTiktok className="w-4 h-4" />
                     </a>
                   </div>
                 </div>
