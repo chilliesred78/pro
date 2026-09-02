@@ -28,8 +28,7 @@ const RestaurantLocation = () => {
                     </div>
 
                     {/* Action Button */}
-                    <a
-                        href="https://www.google.com/maps/place/Red+chillies+family+restaurant/@27.645596,84.1273873,17z/data=!3m1!4b1!4m6!3m5!1s0x3994513c391b0007:0x425b3119c1519fa1!8m2!3d27.645596!4d84.1273873"
+                    <a href="https://www.google.com/maps/place/Red+chillies+family+restaurant/@27.6455995,84.1273762,21z/data=!4m6!3m5!1s0x3994513c391b0007:0x425b3119c1519fa1!8m2!3d27.645596!4d84.1273873!16s%2Fg%2F11h7_k9kn3?entry=ttu&g_ep=EgoyMDI2MDgzMC4wIKXMDSoASAFQAw%3D%3D"
                         target="_blank"
                         rel="noopener noreferrer"
                         className="w-full inline-flex items-center justify-center gap-2 px-6 py-3.5 bg-[#D4AF37] hover:bg-[#c49f27] text-black font-semibold text-sm rounded-xl transition-all duration-300 shadow-lg hover:shadow-[#D4AF37]/25 active:scale-[0.98]"
